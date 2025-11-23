@@ -7,9 +7,6 @@ Flask-SocketIO[async]>=5.0.0  # Understøtter flere async-modes
 # Eventlet for optimal asynkron håndtering
 eventlet==0.33.0  # Stabil version til Flask-SocketIO
 
-# PyTorch (since TensorFlow is not supported)
-torch==2.1.0  # Mindre version for stabilitet
-
 # NumPy for numeriske beregninger
 numpy>=1.21.0
 
